@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sip & Serenade | Cafe, KTV & Live Music</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        espresso: '#2C1A14',
+                        cream: '#FDFBF7',
+                        goldAccent: '#C5A880',
+                        warmTaupe: '#8C7A6B',
+                        charcoalMuted: '#3A322D'
+                    },
+                    fontFamily: {
+                        serif: ['Georgia', 'serif'],
+                        sans: ['Helvetica Neue', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(44, 26, 20, 0.75), rgba(44, 26, 20, 0.85)), 
+                              url('https://scontent.fmnl8-3.fna.fbcdn.net/v/t39.30808-6/663244280_122108675163267245_8277958139391245337_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeHeLMbc-fE6LAU_NrzOwQnfwZp5avi1yLbBmnlq-LXIts0pjWP_WYAU2Q2607Dd1ACxekVgDReK5tuj_bZ06lfM&_nc_ohc=KdL5uu3hjH0Q7kNvwFryHaC&_nc_oc=Adqb9WpYrCkeC6oluiFhAiRRyt5h4h4o4-Rzz5tdgbpcH8p2NIlah0xw4UGiASrukJFpQvE5g4ENh2IqT7UhvBRl&_nc_zt=23&_nc_ht=scontent.fmnl8-3.fna&_nc_gid=WzC4Xy3wEbWbFBRsJvrCrg&_nc_ss=7b2a8&oh=00_Af9HojKusB5G4WyglDFmTmyEk3zcLm0k__jezazIXkLwIw&oe=6A26098F');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoalMuted font-sans">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-espresso text-white border-b border-goldAccent/20 px-6 py-4 shadow-md">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="font-serif text-2xl font-bold tracking-wide text-goldAccent">
+                Sip & <span class="text-white">Serenade</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider font-semibold">
+                <a href="#about" class="hover:text-goldAccent transition">The Concept</a>
+                <a href="#pillars" class="hover:text-goldAccent transition">Our Pillars</a>
+                <a href="#calendar" class="hover:text-goldAccent transition">Promos</a>
+                <a href="#catering" class="hover:text-goldAccent transition">B2B Catering</a>
+                <a href="#contact" class="bg-goldAccent text-espresso px-4 py-2 rounded font-bold hover:bg-white hover:text-espresso transition">Book a Table</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg min-h-[85vh] flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <span class="text-goldAccent uppercase tracking-widest font-bold text-sm block mb-3">A Multi-Sensory Lifestyle Concept</span>
+            <h1 class="font-serif text-4xl md:text-6xl font-bold mb-6 leading-tight">Exceptional Culinary & Immersive Entertainment</h1>
+            <p class="text-lg md:text-xl text-stone-300 mb-8 max-w-2xl mx-auto">
+                A high-productivity workspace for creators and remote professionals. And energetic social destination with private KTV suites and a live in-house band.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-goldAccent text-espresso px-8 py-3 rounded font-bold text-lg hover:bg-white transition shadow-lg">
+                    Reserve KTV Suite
+                </a>
+                <a href="#pillars" class="border-2 border-white px-8 py-3 rounded font-bold text-lg hover:bg-goldAccent hover:border-goldAccent transition">
+                    Explore Menu & Music
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Brand Concept Section -->
+    <section id="about" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-espresso mb-6 border-l-4 border-goldAccent pl-4">
+                    The Perfect Rhythm For Your Day
+                </h2>
+                <p class="text-justify leading-relaxed mb-4 text-stone-700">
+                    Sip & Serenade thrives as a unique balance of premium workspace and vibrant social environment. We understand that modern professionals, students, and creatives need a steady, high-connectivity space during daylight hours to thrive.
+                </p>
+                <p class="text-justify leading-relaxed text-stone-700">
+                    But when the sun sets, work gives way to play. The venue seamlessly adapts into a premium entertainment ecosystem powered by our full-scale acoustic staging, private soundproof luxury KTV lounges, and a stellar culinary experience.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <!-- TIP: Replace these Unsplash source URLs with your Facebook image URLs directly if desired -->
+                <img src="https://scontent.fmnl8-2.fna.fbcdn.net/v/t39.30808-6/656778360_122106973677267245_1412286342253826740_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeFaKzey5jbLiCh5xPa1yzbL6J32Z-JKhUfonfZn4kqFR4nXn4xyoAgjBqHfQC--Kwlip6O_8_HQcdwTGydFTVCF&_nc_ohc=RERmbokuo3gQ7kNvwFdCCZK&_nc_oc=AdpzZ8BVoUJMsuzPlcwvx-1iuGFwPvyZiY2AUgjBbfkOyogDIltM8vcBubHQ5hrisHoFQxShBBf1GJqRst7xpfYX&_nc_zt=23&_nc_ht=scontent.fmnl8-2.fna&_nc_gid=DGteyKtR4AwCy4L_1Y_31g&_nc_ss=7b2a8&oh=00_Af9b7KUrqwTJ7P0fKOxPc7jxPOksKqLSQAQlQQL_EzrcLg&oe=6A2608C6" alt="Cafe Day Vibe" class="rounded-lg shadow-md object-cover h-48 w-full">
+                <img src="https://scontent.fmnl8-3.fna.fbcdn.net/v/t39.30808-6/637362723_122101853931267245_3357750918336734015_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGZYvp-AzXiwepB7qTmlyzcFVkviA8LqMAVWS-IDwuowMpOCFddhbilnBT6eSCHAO8_xk0K0BdeexOIMC7xZnEd&_nc_ohc=4aLpWaajpw4Q7kNvwEyH54P&_nc_oc=AdqANpPH0ZSpV4oYS2UqPi0Pd3YJqs-MmwWFkP6gQUo3U9ySWAgnPFbbyKgG3Ndo2RnK1RYDhOzgy6jLtLIt2dTx&_nc_zt=23&_nc_ht=scontent.fmnl8-3.fna&_nc_gid=ehoPDLGvxiGIpENHvqahtw&_nc_ss=7b2a8&oh=00_Af9eoUfgNDVj6zjW_oGY5duro2f4iS6wJy3fEgevJ_Jj2g&oe=6A261091" alt="Live Music Night Vibe" class="rounded-lg shadow-md object-cover h-48 w-full mt-6">
+            </div>
+        </div>
+    </section>
+
+    <!-- The Core Pillars Section -->
+    <section id="pillars" class="bg-espresso text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-5xl font-bold text-goldAccent mb-4">Experience Our Brand</h2>
+                <div class="w-24 h-1 bg-goldAccent mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Specialty Coffee & Dining -->
+                <div class="bg-charcoalMuted border border-goldAccent/10 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://scontent.fmnl8-5.fna.fbcdn.net/v/t39.30808-6/670545463_122109576621267245_6190647374451653160_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGOa7nGNSoUL0yVISzwL9vVtkf91MnlFda2R_3UyeUV1jgTI_7rr33xvpY8Q6gqcrbijPCz4STjUopW3-1qVDBF&_nc_ohc=8EFJRzEvoSMQ7kNvwHkNQNw&_nc_oc=AdphiGG9TIg_aFO25iB5vMKaiuia7fu0Y54crHQJAi3-YgYt0ng0Eor9yqow_PE71wp6FbXox56HchS7Mgyp2ouC&_nc_zt=23&_nc_ht=scontent.fmnl8-5.fna&_nc_gid=_Os4b9wUH1oE3lZ7h3mTJw&_nc_ss=7b2a8&oh=00_Af8CYO6U-qAUpj06swqo0m__KvmyZ842PkkgzM77QEJXkg&oe=6A2613FA" alt="Specialty Coffee" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl font-bold text-goldAccent mb-3">Specialty Cafe & Dining</h3>
+                        <p class="text-stone-300 text-sm leading-relaxed">
+                            Handcrafted espresso blends, premium single-origin pour-overs, and a meticulously curated food menu designed to keep you fueled all day long.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Private KTV Suites -->
+                <div class="bg-charcoalMuted border border-goldAccent/10 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://scontent.fmnl8-6.fna.fbcdn.net/v/t39.30808-6/652534748_122106837585267245_1352857959132404996_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_eui2=AeGt_7cH3LEAa-zLTyhPu-fFaiVROhMt2oZqJVE6Ey3ahpiOvUc9zgaZr_Q58VnjA-WEPbTtBaD5-_fKO2O0PgfM&_nc_ohc=VshGolvqiy4Q7kNvwHaeI1p&_nc_oc=AdoifYcoDwzKo6btk_zI2p-TFJ2mlzHY2t8oa7fnIIljl2BAtXMLckcQhOwRtlvpWsAnMkQpIzgAk8Ldo6fvwnaY&_nc_zt=23&_nc_ht=scontent.fmnl8-6.fna&_nc_gid=4qYx0lqkP-Yr0OdCo1QW2A&_nc_ss=7b2a8&oh=00_Af9vovFiNsEGMvXRV0qELbp0PHN8cZLcNrwrTJYez3NDug&oe=6A261D43" alt="KTV Rooms" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl font-bold text-goldAccent mb-3">Private KTV Suites</h3>
+                        <p class="text-stone-300 text-sm leading-relaxed">
+                            Soundproof, acoustically optimized private entertainment suites perfect for your barkada nights, family gatherings, or milestone events.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- The In-House Band -->
+                <div class="bg-charcoalMuted border border-goldAccent/10 rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600" alt="Live In House Band" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl font-bold text-goldAccent mb-3">Professional In-House Band</h3>
+                        <p class="text-stone-300 text-sm leading-relaxed">
+                            Immerse yourself in beautiful sounds. From weekend sets to customized repertoire profiles, our band brings soul and unmatched acoustic energy to the floor.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Corporate Catering Focus -->
+    <section id="catering" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="bg-stone-100 border-l-8 border-espresso rounded-r-xl p-8 md:p-12 shadow-md">
+            <div class="grid md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2">
+                    <span class="text-xs uppercase tracking-widest text-warmTaupe font-bold block mb-2">B2B Corporate Strategy</span>
+                    <h2 class="font-serif text-3xl font-bold text-espresso mb-4">Premium Corporate Catering Packages</h2>
+                    <p class="text-stone-700 leading-relaxed mb-6">
+                        Bring the premium culinary standards of Sip & Serenade right into your office floor. We provide tailored solutions ranging from individual <strong>Boardroom Plated Tiers</strong> to standard <strong>Daily Grind Tiers</strong> and standalone <strong>Office Coffee Break Carts</strong> complete with baristas.
+                    </p>
+                    <div class="flex flex-wrap gap-4 text-xs font-semibold uppercase tracking-wider text-espresso">
+                        <span class="bg-goldAccent/30 px-3 py-1 rounded">Boardroom Tier</span>
+                        <span class="bg-goldAccent/30 px-3 py-1 rounded">Daily Grind Tier</span>
+                        <span class="bg-goldAccent/30 px-3 py-1 rounded">Office Coffee Carts</span>
+                    </div>
+                </div>
+                <div class="text-center md:text-right">
+                    <a href="#contact" class="inline-block bg-espresso text-white px-6 py-4 rounded font-bold uppercase tracking-wider hover:bg-goldAccent hover:text-espresso transition shadow-md">
+                        Request a Taste Test
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promotional Spotlights / Calendar Highlights -->
+    <section id="calendar" class="py-12 bg-cream border-t border-stone-200 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-serif text-3xl font-bold text-espresso mb-4">Join Our Community</h2>
+            <p class="text-stone-600 max-w-xl mx-auto mb-8">
+                Follow our official social media channels for weekly menus showcases, unique random culinary facts, luxury KTV spotlights, and authentic customer experience testimonials!
+            </p>
+            <div class="inline-block bg-white p-6 border border-goldAccent/30 rounded-xl shadow-sm text-left max-w-md w-full mx-auto">
+                <div class="flex items-center space-x-3 mb-3">
+                    <span class="bg-red-500 text-white font-bold text-xs px-2 py-0.5 rounded uppercase">June Promo</span>
+                    <h4 class="font-bold text-espresso">Father's Day "King of the Mic"</h4>
+                </div>
+                <p class="text-xs text-stone-600 leading-relaxed">
+                    Nominate your father figure on our social channels by sharing your most heartfelt story to unlock a complimentary private KTV suite block session complete with signature snacks!
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="bg-charcoalMuted text-white py-20 px-6 border-t-2 border-goldAccent/20">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-goldAccent mb-4">Secure Your Session</h2>
+            <p class="text-stone-300 mb-8">Ready to work productively or serenade the evening away? Send us an inquiry instantly.</p>
+            
+            <form class="space-y-4 text-left" onsubmit="event.preventDefault(); alert('Reservation inquiry simulated!');">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1">Full Name</label>
+                        <input type="text" class="w-full p-3 bg-espresso border border-stone-700 rounded text-white focus:outline-none focus:border-goldAccent" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1">Email Address</label>
+                        <input type="email" class="w-full p-3 bg-espresso border border-stone-700 rounded text-white focus:outline-none focus:border-goldAccent" required>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1">Booking Type</label>
+                    <select class="w-full p-3 bg-espresso border border-stone-700 rounded text-stone-300 focus:outline-none focus:border-goldAccent">
+                        <option>Table Reservation (Daytime Workspace / Dining)</option>
+                        <option>Private KTV Suite Session</option>
+                        <option>B2B Corporate Catering / Taste Test Request</option>
+                        <option>Turnkey Event Venue Rental (Milestones/Off-sites)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-stone-400 mb-1">Message / Special Notes</label>
+                    <textarea rows="4" class="w-full p-3 bg-espresso border border-stone-700 rounded text-white focus:outline-none focus:border-goldAccent" placeholder="Tell us about your event size, dates, or specific song requests..."></textarea>
+                </div>
+                <button type="submit" class="w-full bg-goldAccent text-espresso p-4 font-bold rounded uppercase tracking-widest hover:bg-white transition shadow-lg">
+                    Submit Inquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-espresso text-stone-500 text-center py-8 text-xs border-t border-stone-900">
+        <p class="mb-2">&copy; 2026 Sip & Serenade. All Rights Reserved.</p>
+        <p>Built with ❤️ for deployment on GitHub Pages.</p>
+        <p>TEST WEBSITE | PAUL ADAME</p>
+    </footer>
+
+</body>
+</html>
